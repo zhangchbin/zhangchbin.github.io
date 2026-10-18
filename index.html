@@ -128,11 +128,11 @@
 
 <div style="margin-bottom: 20px;">
 	<button id="btn-first-author" class="author-filter-btn active" onclick="filterPublications('first')" style="padding: 8px 16px; margin-right: 10px; background-color: #527bbd; color: white; border: none; border-radius: 4px; cursor: pointer; font-family: Arial; font-size: 14px;">First/Co-First Author</button>
-	<button id="btn-co-author" class="author-filter-btn" onclick="filterPublications('co')" style="padding: 8px 16px; background-color: #cccccc; color: #333; border: none; border-radius: 4px; cursor: pointer; font-family: Arial; font-size: 14px;">Co-Author</button>
+	<button id="btn-co-author" class="author-filter-btn" onclick="filterPublications('co')" style="padding: 8px 16px; margin-right: 10px; background-color: #cccccc; color: #333; border: none; border-radius: 4px; cursor: pointer; font-family: Arial; font-size: 14px;">Co-Author</button>
+	<button id="btn-tech-report" class="author-filter-btn" onclick="filterPublications('report')" style="padding: 8px 16px; background-color: #cccccc; color: #333; border: none; border-radius: 4px; cursor: pointer; font-family: Arial; font-size: 14px;">Technical Report</button>
 </div>
 <div id="topic-tags-container" style="margin-bottom: 20px; margin-top: 10px;">
 	<span class="topic-tag" onclick="highlightPapers('Visual Perception Model')" style="display: inline-block; background-color: #f0f0f0; color: #333; padding: 5px 12px; margin-right: 8px; margin-bottom: 8px; border-radius: 15px; font-size: 12px; cursor: pointer; font-family: Arial;">Visual Perception Model</span>
-	<span class="topic-tag" onclick="highlightPapers('MoE Foundation Model')" style="display: inline-block; background-color: #f0f0f0; color: #333; padding: 5px 12px; margin-right: 8px; margin-bottom: 8px; border-radius: 15px; font-size: 12px; cursor: pointer; font-family: Arial;">MoE Foundation Model</span>
 	<span class="topic-tag" onclick="highlightPapers('Reinforcement Learning for MLLMs')" style="display: inline-block; background-color: #f0f0f0; color: #333; padding: 5px 12px; margin-right: 8px; margin-bottom: 8px; border-radius: 15px; font-size: 12px; cursor: pointer; font-family: Arial;">Reinforcement Learning for MLLMs</span>
 	<span class="topic-tag" onclick="highlightPapers('All')" style="display: inline-block; background-color: #527bbd; color: white; padding: 5px 12px; margin-right: 8px; margin-bottom: 8px; border-radius: 15px; font-size: 12px; cursor: pointer; font-family: Arial;">All</span>
 </div>
@@ -164,7 +164,7 @@
 		</div>
 	</li>
 
-	<li class="publication-item" data-author-type="first" data-tags="MoE Foundation Model" style="display: flex; align-items: flex-start; margin-bottom: 20px; transition: background-color 0.3s;">
+	<li class="publication-item" data-author-type="first" data-tags="Visual Perception Model" style="display: flex; align-items: flex-start; margin-bottom: 20px; transition: background-color 0.3s;">
 		<div style="margin-right: 15px; flex-shrink: 0; position: relative; width: 150px; height: 100px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(20, 40, 80, 0.10);">
 			<a href="https://arxiv.org/abs/2412.10028v4" target="_blank" style="display: block; width: 100%; height: 100%; position: relative;"><img src="./pic/papers/mrdetr++.png" alt="Paper thumbnail" style="width: 100%; height: 100%; object-fit: cover; display: block;"><span style="position: absolute; top: 0; left: 0; right: 0; background-color: #b45309; color: #fff; font-size: 11px; font-weight: 700; text-align: center; padding: 2px 0; letter-spacing: .3px;">IEEE TPAMI 2026</span></a>
 		</div>
@@ -182,7 +182,7 @@
 	  </font>
 	 </p>
 		<div class="paper-tags" style="margin-top: 8px;">
-			<span style="display: inline-block; background-color: #e8f4f8; color: #2c5f7d; padding: 3px 8px; margin-right: 5px; margin-bottom: 5px; border-radius: 12px; font-size: 11px; font-family: Arial;">MoE Foundation Model</span>
+			<span style="display: inline-block; background-color: #e8f4f8; color: #2c5f7d; padding: 3px 8px; margin-right: 5px; margin-bottom: 5px; border-radius: 12px; font-size: 11px; font-family: Arial;">Visual Perception Model</span>
 		</div>
 		</div>
 	</li>
@@ -328,6 +328,27 @@
 		</div>
 	</li>
 	
+	<li class="publication-item" data-author-type="report" data-tags="Reinforcement Learning for MLLMs" style="display: flex; align-items: flex-start; margin-bottom: 20px; transition: background-color 0.3s;">
+		<div style="margin-right: 15px; flex-shrink: 0; position: relative; width: 150px; height: 100px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(20, 40, 80, 0.10);">
+			<a href="https://arxiv.org/abs/2609.28554" target="_blank" style="display: block; width: 100%; height: 100%; position: relative;"><img src="./pic/papers/pistis.png" alt="Paper thumbnail" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"><span style="position: absolute; top: 0; left: 0; right: 0; background-color: #0f766e; color: #fff; font-size: 10px; font-weight: 700; text-align: center; padding: 2px 0; letter-spacing: .2px;">Technical Report</span></a>
+		</div>
+		<div style="flex: 1;">
+			<p style="margin-left: 0px; line-height: 150%; margin-top: 0px; margin-bottom: 10px;"><font face="Arial" size="3"><meta charset="utf-8">
+            Pistis Technical Report <br>
+         <i>   ByteDance </i><br>
+		<b>Technical Report</b>, 2026 <br>
+		[<a href="https://arxiv.org/abs/2609.28554">arXiv</a>]
+		[<a href="https://pististeam.github.io/">project page</a>]
+		<br>
+		<b><font color="#E3550E">IDRL interleaves on-policy distillation and RL to post-train 27B and 9B multimodal models for deep reasoning and long-horizon agentic search.</font></b>
+	  </font>
+	 </p>
+		<div class="paper-tags" style="margin-top: 8px;">
+			<span style="display: inline-block; background-color: #e8f4f8; color: #2c5f7d; padding: 3px 8px; margin-right: 5px; margin-bottom: 5px; border-radius: 12px; font-size: 11px; font-family: Arial;">Reinforcement Learning for MLLMs</span>
+		</div>
+		</div>
+	</li>
+
 	<li class="publication-item" data-author-type="co" data-tags="Visual Perception Model" style="display: flex; align-items: flex-start; margin-bottom: 20px; transition: background-color 0.3s;">
 		<div style="margin-right: 15px; flex-shrink: 0; position: relative; width: 150px; height: 100px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(20, 40, 80, 0.10);">
 			<a href="https://arxiv.org/abs/2107.13978" target="_blank" style="display: block; width: 100%; height: 100%; position: relative;"><img src="./pic/papers/pss.jpg" alt="Paper thumbnail" style="width: 100%; height: 100%; object-fit: cover; display: block;"><span style="position: absolute; top: 0; left: 0; right: 0; background-color: #2563eb; color: #fff; font-size: 11px; font-weight: 700; text-align: center; padding: 2px 0; letter-spacing: .3px;">ICCV 2021</span></a>
@@ -412,17 +433,19 @@ function applyFilters() {
         item.style.backgroundColor = '';
     });
 
-    if (currentAuthorType === 'first') {
-        btnFirst.style.backgroundColor = '#527bbd';
-        btnFirst.style.color = 'white';
-        btnCo.style.backgroundColor = '#cccccc';
-        btnCo.style.color = '#333';
-    } else {
-        btnFirst.style.backgroundColor = '#cccccc';
-        btnFirst.style.color = '#333';
-        btnCo.style.backgroundColor = '#527bbd';
-        btnCo.style.color = 'white';
-    }
+    [
+        { type: 'first', el: btnFirst },
+        { type: 'co', el: btnCo },
+        { type: 'report', el: document.getElementById('btn-tech-report') }
+    ].forEach(function (btn) {
+        if (btn.type === currentAuthorType) {
+            btn.el.style.backgroundColor = '#527bbd';
+            btn.el.style.color = 'white';
+        } else {
+            btn.el.style.backgroundColor = '#cccccc';
+            btn.el.style.color = '#333';
+        }
+    });
 
     document.querySelectorAll('.topic-tag').forEach(function (tag) {
         const tagText = tag.textContent.trim();
@@ -459,25 +482,25 @@ document.addEventListener('DOMContentLoaded', function() {
 		<div style="flex-shrink: 0; width: 52px; height: 52px; border-radius: 8px; background-color: #ffffff; border: 1px solid #e3e8ef; display: flex; align-items: center; justify-content: center; margin-right: 16px; padding: 7px; box-sizing: border-box;"><img src="./pic/logos/bytedance.svg" alt="ByteDance" style="width: 100%; height: 100%; object-fit: contain;"></div>
 		<div style="flex: 1;"><font face="Arial" size="3"><meta charset="utf-8">
 			<b>ByteDance</b> &nbsp;·&nbsp; Internship &nbsp;·&nbsp; 2026.05 ~ present &nbsp;·&nbsp; Beijing
-		</font></div>
+		</font><div style="font-size: 12px; color: #8a93a0; margin-top: 3px;">Topic: Coding and self-evolving agent</div></div>
 	</li>
 	<li style="display: flex; align-items: center; margin-bottom: 12px; padding: 12px 16px; background-color: #f7f9fc; border-left: 4px solid #0166fe; border-radius: 6px; transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateX(4px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.08)';" onmouseout="this.style.transform='translateX(0)'; this.style.boxShadow='none';">
 		<div style="flex-shrink: 0; width: 52px; height: 52px; border-radius: 8px; background-color: #ffffff; border: 1px solid #e3e8ef; display: flex; align-items: center; justify-content: center; margin-right: 16px; padding: 7px; box-sizing: border-box;"><img src="./pic/logos/saic.svg" alt="SAIC Motor" style="width: 100%; height: 100%; object-fit: contain;"></div>
 		<div style="flex: 1;"><font face="Arial" size="3"><meta charset="utf-8">
 			<b>SAIC Motor Autonomous</b> &nbsp;·&nbsp; Engineer &nbsp;·&nbsp; 2022.07 ~ 2023.01 &nbsp;·&nbsp; Shanghai, working closely with <a href="https://scholar.google.com/citations?user=XTxz10QAAAAJ&hl=zh-CN&oi=sra">Dr. Peixuan Li</a>
-		</font></div>
+		</font><div style="font-size: 12px; color: #8a93a0; margin-top: 3px;">Topic: Bird's-Eye-View (BEV) perception</div></div>
 	</li>
 	<li style="display: flex; align-items: center; margin-bottom: 12px; padding: 12px 16px; background-color: #f7f9fc; border-left: 4px solid #00a0a0; border-radius: 6px; transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateX(4px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.08)';" onmouseout="this.style.transform='translateX(0)'; this.style.boxShadow='none';">
 		<div style="flex-shrink: 0; width: 52px; height: 52px; border-radius: 8px; background-color: #ffffff; border: 1px solid #e3e8ef; display: flex; align-items: center; justify-content: center; margin-right: 16px; padding: 7px; box-sizing: border-box;"><img src="./pic/logos/nio.svg" alt="NIO" style="width: 100%; height: 100%; object-fit: contain;"></div>
 		<div style="flex: 1;"><font face="Arial" size="3"><meta charset="utf-8">
 			<b>NIO Autonomous</b> &nbsp;·&nbsp; Internship &nbsp;·&nbsp; 2022.01 ~ 2022.04 &nbsp;·&nbsp; Beijing
-		</font></div>
+		</font><div style="font-size: 12px; color: #8a93a0; margin-top: 3px;">Topic: Bird's-Eye-View (BEV) perception</div></div>
 	</li>
 	<li style="display: flex; align-items: center; margin-bottom: 12px; padding: 12px 16px; background-color: #f7f9fc; border-left: 4px solid #3c3c3c; border-radius: 6px; transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateX(4px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.08)';" onmouseout="this.style.transform='translateX(0)'; this.style.boxShadow='none';">
 		<div style="flex-shrink: 0; width: 52px; height: 52px; border-radius: 8px; background-color: #ffffff; border: 1px solid #e3e8ef; display: flex; align-items: center; justify-content: center; margin-right: 16px; padding: 7px; box-sizing: border-box;"><img src="./pic/logos/dji.svg" alt="DJI" style="width: 100%; height: 100%; object-fit: contain;"></div>
 		<div style="flex: 1;"><font face="Arial" size="3"><meta charset="utf-8">
 			<b>DJI</b> &nbsp;·&nbsp; Internship &nbsp;·&nbsp; 2021.06 ~ 2021.08 &nbsp;·&nbsp; Shenzhen
-		</font></div>
+		</font><div style="font-size: 12px; color: #8a93a0; margin-top: 3px;">Topic: Bird's-Eye-View (BEV) perception</div></div>
 	</li>
 </ul>
 
